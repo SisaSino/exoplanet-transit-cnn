@@ -1,0 +1,10 @@
+lightkurve
+astropy
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch
+pyyaml
+tqdm
