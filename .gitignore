@@ -1,0 +1,66 @@
+# --- Data (never commit; regenerate with scripts) ---
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.fits
+*.fits.gz
+*.parquet
+*.npz
+*.npy
+*.h5
+*.hdf5
+
+# --- Model artifacts ---
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# --- Experiment tracking / logs ---
+runs/
+wandb/
+mlruns/
+lightning_logs/
+*.log
+
+# --- Local caches (lightkurve/astropy cache to ~/.lightkurve and ~/.astropy, outside the repo, but just in case) ---
+.lightkurve/
+.lightkurve-cache/
+.astropy/
+.cache/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Environments / secrets ---
+.venv/
+venv/
+.conda/
+env/
+.env
+.env.*
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+# Outputs: we'll strip them automatically with nbstripout via pre-commit (Stage 4)
+
+# --- Editors / OS ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
