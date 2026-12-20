@@ -6,7 +6,7 @@ Detecting planets around other stars by classifying noisy brightness time series
 
 ![Raw Kepler-10 light curve (left) and the same data folded on the planet's orbital period (right), revealing a small transit dip](reports/figures/sanity_check_kepler10.png)
 
-## Summary (plain English)
+## Summary
 
 When a planet passes in front of its star, the star's brightness dips very slightly, by as little as 0.01%. Space telescopes record the brightness of hundreds of thousands of stars over years, so the data is a huge collection of noisy time series. Most dips are not planets: binary stars, instrument glitches and stellar activity all mimic them.
 
