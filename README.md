@@ -18,7 +18,7 @@ You don't need astronomy to see what makes this interesting, it is a showcase of
 
 | Challenge | How it appears here | Approach | Where in the repo |
 |---|---|---|---|
-| **Severe class imbalance** | Real planets are a small minority of candidates | Weighted loss / resampling, threshold selection | `src/exoplanet_cnn/` *(planned)* |
+| **Class imbalance** | Planets are the minority (36% of labeled KOIs), and real searches are far more skewed | Class-weighted loss, PR metrics, precision recomputed at lower prevalence | `docs/data_notes.md` |
 | **Noisy time-series preprocessing** | Slow drifts and instrument noise swamp the signal | Detrending, outlier removal, phase folding, binning into two fixed-length "views" | `src/exoplanet_cnn/` *(planned)* |
 | **Data leakage** | The same star yields many related examples | Train/validation/test split **by star**, with a test that enforces it | `tests/` *(planned)* |
 | **Metrics that fit the problem** | Accuracy is misleading when positives are rare | Precision-recall curves, average precision, threshold analysis | `reports/` *(planned)* |
